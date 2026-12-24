@@ -3,7 +3,6 @@
 
 ![Status](https://img.shields.io/badge/Status-Ongoing%20Research-amber?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white)
-
 ![Optimization](https://img.shields.io/badge/Optimization-PuLP%20%7C%20CBC%20Solver-darkgreen?style=for-the-badge)
 ![LaTeX](https://img.shields.io/badge/Report-LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
 
