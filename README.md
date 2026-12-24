@@ -12,7 +12,7 @@
 
 ## Overview
 
-Severely imbalanced classification problems—where the minority class accounts for a small fraction of observations (e.g., fraud detection, rare-disease diagnosis, industrial fault detection)—pose a major challenge for conventional variable selection methods. Standard heuristic selectors such as Stepwise Selection, LASSO ($\ell_1$), and tree-based importance rankings lack global optimality guarantees and frequently suppress weak minority-class signals under severe multicollinearity.
+Severely imbalanced classification problems where the minority class accounts for a small fraction of observations (e.g., fraud detection, rare-disease diagnosis, industrial fault detection) pose a major challenge for conventional variable selection methods. Standard heuristic selectors such as Stepwise Selection, LASSO ($\ell_1$), and tree-based importance rankings lack global optimality guarantees and frequently suppress weak minority-class signals under severe multicollinearity.
 
 This research formulates and benchmarks an exact **Normalized Goal Mixed-Integer Linear Programming (GILP)** framework for discrete feature selection under severe class imbalance (**15.7:1 skew; 5.99% fraud prevalence**) using the **Oracle Auto Insurance Fraud dataset** ($N = 15{,}420$ claims; $p = 123$ one-hot encoded predictors). The proposed model is rigorously compared against four benchmark selectors under a locked cardinality budget of **$k = 34$ features** ($k/p = 0.276$).
 
